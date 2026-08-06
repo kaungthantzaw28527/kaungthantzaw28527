@@ -3,10 +3,10 @@
 
 <br />
 
-- 🔭 I’m currently working on **Chapter-11's IDIOTS Coffee Shop website**
-- 🌱 I’m currently learning **JavaScript and Red Team Training (RPT)**
-- 🤝 I’m looking for help with **Mastering Advanced Networking and Cybersecurity frameworks.**
-- 💬 Ask me about **Software Engineering student life, JavaScript basics, or Security exploration.**
+- 🔭 I’m currently working on **Chapter-11's IDIOTS Coffee Shop website (Full-Stack with React & Next.js)**
+- 🌱 I’m currently learning **Next.js, MongoDB, and Red Team Training (RPT)**
+- 🤝 I’m looking for help with **Mastering Advanced Networking, Red Teaming, and Cybersecurity frameworks.**
+- 💬 Ask me about **Full-Stack Development (React/Next.js), Linux, or Security Exploration.**
 - 📫 How to reach me **kaunglinux.dev@gmail.com , kaungthantzaw28527@gmail.com**
 
 <br />
