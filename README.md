@@ -1,51 +1,67 @@
-### Hi there, I'm Kaung Thant Zaw 👋
 
-**CyberSecurity , Software Engineering**
+# Hi there, I'm Kaung Thant Zaw 👋
 
-I am currently pursuing a degree in **Cybersecurity at Asia Pacific University (APU), Malaysia**. In 2024, I also studied Software Engineering in Myanmar, which helped build my foundation in technology and software development.
+### Cybersecurity Student | Aspiring Red Team Operator
 
-I prefer **hands-on learning and practical experience** over theory alone. My main passion lies in **Cybersecurity, particularly Red Team Operations**, where I aim to develop my skills in ethical hacking and security testing.
+I'm currently pursuing a degree in **Cybersecurity at Asia Pacific University (APU), Malaysia**. I previously studied Software Engineering in Myanmar, building my foundation in software development and technology.
 
-My long-term goal is to become a **Cybersecurity Professional** capable of working at an international level. After graduation, I plan to gain practical industry experience, continuously identify my weaknesses, and improve my technical skills step by step.
+My main interests are **Cybersecurity, Red Team Operations, Ethical Hacking, and Security Testing**. I enjoy hands-on learning and continuously improving my technical skills through practical experience.
 
-I also aspire to pursue a **Master's degree in Cybersecurity** to deepen my knowledge and further advance my career in this field.
+My long-term goal is to become an internationally capable Cybersecurity Professional and pursue a Master's degree in Cybersecurity.
 
-### Connect with me
+---
 
-[<img src="https://img.shields.io/badge/Website-102216?style=for-the-badge&logo=aboutdotme&logoColor=11d452"/>](https://kaungthantzaw.kaunglinux-dev.workers.dev/) [<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/kaungthantzaw28527) [<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](mailto:kaungthantzaw28527@gmail.com) [<img src="https://img.shields.io/badge/Instagram-102216?style=for-the-badge&logo=instagram&logoColor=11d452"/>](https://instagram.com/kaungthantzaw52) [<img src="https://img.shields.io/badge/Threads-102216?style=for-the-badge&logo=threads&logoColor=11d452"/>](https://threads.net/@kaungthantzaw52) [<img src="https://img.shields.io/badge/YouTube-102216?style=for-the-badge&logo=youtube&logoColor=11d452"/>](https://youtube.com/@sir-bat20) [<img src="https://img.shields.io/badge/Twitch-102216?style=for-the-badge&logo=twitch&logoColor=11d452"/>](https://twitch.tv/lazypixel52) <img src="https://img.shields.io/badge/Discord-102216?style=for-the-badge&logo=discord&logoColor=11d452" alt="Discord"/>
+### 🌐 Connect with Me
 
-### Tech Stack
+[![Website](https://img.shields.io/badge/Website-102216?style=for-the-badge&logo=aboutdotme&logoColor=11d452)](https://kaungthantzaw.kaunglinux-dev.workers.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452)](https://github.com/kaungthantzaw28527)
+[![Email](https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452)](mailto:kaungthantzaw28527@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-102216?style=for-the-badge&logo=instagram&logoColor=11d452)](https://instagram.com/kaungthantzaw52)
+[![Threads](https://img.shields.io/badge/Threads-102216?style=for-the-badge&logo=threads&logoColor=11d452)](https://threads.net/@kaungthantzaw52)
+[![YouTube](https://img.shields.io/badge/YouTube-102216?style=for-the-badge&logo=youtube&logoColor=11d452)](https://youtube.com/@sir-bat20)
+[![Twitch](https://img.shields.io/badge/Twitch-102216?style=for-the-badge&logo=twitch&logoColor=11d452)](https://twitch.tv/lazypixel52)
 
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Vite-9135FF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-102216?style=for-the-badge&logo=css3&logoColor=11d452" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-102216?style=for-the-badge&logo=java&logoColor=11d452" alt="Java"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/>
-  <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native"/>
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-102216?style=flat-square&logo=java&logoColor=11d452)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Frontend & Frameworks**
+<br/>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Databases**
+<br/>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Tools & Platforms**
+<br/>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+
+---
 
 ### 📊 Engineering Metrics
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kaungthantzaw28527&layout=compact&theme=dark" alt="Top Languages" />
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kaungthantzaw28527&layout=compact&theme=dark)
